@@ -5,7 +5,7 @@ import os
 # !! ÖNEMLİ !!
 # BURAYA KENDİ API ANAHTARINI YAPIŞTIR
 # Tırnak işaretlerinin içinde olmalı.
-API_KEY = "AIzaSyDh2-IufZwGRfjkb1QknzQAkO40Gi0AGU4" 
+API_KEY = "YOUR API KEY" 
 
 # API anahtarımızı Google kütüphanesine tanıtıyoruz.
 try:
@@ -49,5 +49,6 @@ while True:
     except Exception as e:
         print(f"Bir hata oluştu: {e}")
         break
+
 
 print("Program sonlandırıldı.")
